@@ -6,6 +6,10 @@ This is a source-only starter. It includes no real Canva credentials, connected 
 
 You can see an example of this app running at [https://campaign-image-studio.replit.app/](https://campaign-image-studio.replit.app/).
 
+> **App type: Public or private apps**
+>
+> This example acts on behalf of a signed-in user using the **OAuth authorization code flow** with PKCE. It is **not** a **Service app**: it does not act on behalf of the app itself using the OAuth client credentials flow.
+
 ## Before you start
 
 - Node.js 24 and pnpm 10.
